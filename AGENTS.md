@@ -17,3 +17,4 @@ and `just --list`. Build and test with `just sync`, then `just test vtk` and
 - Closing a plotter that holds a hand-installed pass without releasing it.
   Tests get this from the `_close_plotters` fixture; the component does it in
   `__plotter_close__` and `__plotter_deep_clean__`.
+- **A PR description opens with what changes and why, in two or three plain sentences, then before-and-after examples; mechanics come last.** A reviewer should follow it without opening the diff, and rule or ticket numbers, stacking notes, test output and open doubts belong at the end. → the `pr-description` skill in [codimensional/codim-skills](https://github.com/codimensional/codim-skills/tree/main/skills/pr-description)
